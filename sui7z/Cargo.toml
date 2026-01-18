@@ -1,0 +1,23 @@
+[dependencies]
+sevenz-rust2 = { version = "0.20.1", features = ["zstd","lz4", "brotli", "deflate"] }
+walkdir = "2.5.0"
+wasm-bindgen = { version = "0.2.108", optional = true }
+[features]
+default = []
+wasm = ["sevenz-rust2/default_wasm", "wasm-bindgen"]
+[lib]
+crate-type = ["cdylib", "rlib"]
+name = "sui7z"
+[package]
+edition = "2024"
+name = "sui7z"
+version = "0.1.0"
+[profile.release]
+codegen-units = 1
+debug = false
+incremental = false
+lto = "fat"
+opt-level = "z"
+overflow-checks = false
+panic = "abort"
+strip = true

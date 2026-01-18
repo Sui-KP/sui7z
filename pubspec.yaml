@@ -1,0 +1,9 @@
+name: sui7z
+description: A pure Dart 7z implementation.
+version: 1.0.0
+environment:
+  sdk: ^3.11.0-200.1.beta
+dependencies:
+  ffi: ^2.1.5
+dev_dependencies:
+  lints: ^6.0.0
