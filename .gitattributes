@@ -1,0 +1,5 @@
+*.dart linguist-language=Dart
+*.rs linguist-language=Rust
+*.so linguist-generated
+*.dll linguist-generated
+lib/* -linguist-vendored
